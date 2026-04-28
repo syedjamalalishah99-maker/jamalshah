@@ -1,0 +1,179 @@
+
+
+<!-- navbar start -->
+<div id="navbar"></div>
+
+<!-- navbar end  -->
+
+<!-- slider section start -->
+     <div class="image-slider">
+      
+          <h4>Everything You Need to Write <br> Your Story
+</h4>
+
+<p>Discover the finest stationery from world-renowned brands.
+
+</p>
+
+    <a  href="Notebook.html" class="explore">Explore Products</a>
+     </div>
+     <!-- slider section end -->
+
+
+     <!-- category section start  -->
+    <section class="py-5">
+        <div class="container">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+                <p>Find the perfect bag for every occasion</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 d-flex justify-content-center">
+                    <div class="category-card">
+                        <img src="./copies and jernals/book-1.avif" alt="NoteBooks"
+                            class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">NoteBooks</h3>
+                            <p>Stylish & Functional</p>
+                            <a href="/Notebook.html" class="category-btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 d-flex justify-content-center">
+                    <div class="category-card">
+                        <img src="./pens and markers/pen-2.avif" alt="Pens" class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">Pens</h3>
+                            <p>Compact & Secure</p>
+                            <a href="./PENS.HTML" class="category-btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 d-flex justify-content-center">
+                    <div class="category-card">
+                        <img src="./pens and markers/pen-8.avif" alt="Markers"
+                            class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">Markers</h3>
+                            <p>Elegant & Sophisticated</p>
+                            <a href="./office.html" class="category-btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                
+             <div class="col-lg-3 col-md-6 d-flex justify-content-center">
+                    <div class="category-card">
+                        <img src="./pens and markers/pen-8.avif" alt="Markers"
+                            class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">Gift</h3>
+                            <p>Elegant & Sophisticated</p>
+                            <a href="./gitft.html" class="category-btn">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+    </section>
+
+    <!-- category section start  -->
+    <!-- cart section start  -->
+   
+ <h1 class="text-center mt-5">Stationary Products</h1>
+
+  <!-- Product List -->
+  <div class="container mt-5">
+    <div class="row" id="p-list"></div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="modal" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modal-title"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-6 text-center" >
+              <img src="" class="img-fluid rounded" id="modal-image"style="max-height: 500px; object-fit: contain;"  >
+            </div>
+            <div class="col-md-6">
+              <h5 id="m-title"></h5>
+              <h6 id="m-price" class="text-success"></h6>
+              <p id="m-category" class="text-muted"></p>
+              <p id="m-descript"></p>
+
+              <label class="mt-2">Quantity: </label>
+              <input type="number" id="m-qty" value="1" min="1" class="form-control mb-3" style="width:100px;">
+
+              <div class="d-flex gap-2">
+                <button class="btn btn-warning flex-fill" id="add-cart">Add to Cart</button>
+      
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+   <!-- cart section end -->
+
+
+   <script>
+    // data fetching 
+let html = "";
+fetch('./data.json')
+  .then(response => response.json())
+  .then(json => {
+    for (let data of json) {
+      html += `
+        <div class="col-sm-12 col-md-6 col-lg-4 mb-5 d-flex justify-content-center">
+          <div class="card" style="width: 18rem;">
+            <img src="${data.image}" class="card-img-top" alt="..." height="300">
+            <div class="card-body">
+              <h5 class="card-title">${data.name}</h5>
+              <h5 class="card-title">Rs ${data.price}</h5>
+              <p class="card-text">${data.description}</p>
+              <a href="#" class="btn btn-info view" data-id="${data.id}" style='background-color: #031331;color:white;' onclick='mydata()'>Add to Cart</a>
+           <a href='sample.pdf' download='' style='color:#031331;'><i class="fa-solid fa-circle-arrow-down" style='cursor:pointer;'></i></a>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    document.getElementById("p-list").innerHTML = html;
+    
+  });
+
+ 
+    function mydata(){
+    alert('your data added in your cart')
+  }
+   </script>
+
+<!-- footer start   -->
+
+    <footer id="footer"></footer>
+
+    <!-- footer end  -->
+
+    
+
+
+<script src="./app.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+</html>

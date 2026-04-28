@@ -1,0 +1,73 @@
+[
+
+     {
+          "office_image": "assests/office essentials/Desk Organizer.avif",
+          "name" : "DESK-ORIGANIZER",
+          "price" : "450",
+          "description" : "It is hold to keepp pen,pencils & stationary.ligth weigth and easy to hundle"
+
+
+       
+    },
+{
+    
+          "office_image": "assests/office essentials/File Folder Pack.avif",
+          "name" : "FILE-FOLDER",
+          "price" : "250",
+          "description" : "It is used to keep the paper save available in differnet colors and sizes"
+
+},
+
+     {
+        
+
+          "office_image": "assests/office essentials/Paper Clips Box.avif",
+          "name" : "PAPER-CLIPS BOX",
+          "price" : "150",
+          "description" : "It is used to hold the papers securaly available in different sapes and colors"
+
+
+    },
+
+
+     {
+       
+
+          "office_image": "assests/office essentials/Rubber Stamp Set.avif",
+          "name" : "RUBBER-STAMP",
+          "price" : "500",
+          "description" : "It is easy to use on papers and cards. Ideal for office schools and work craft"
+
+     },
+
+     {
+
+
+          "office_image": "assests/office essentials/Scissors.avif",
+          "name" : "SCISSORS.AVIF",
+          "price" : "500",
+          "description" : "This is use for cutting anything useful for cut paper, fiberic & other material "
+
+
+     },
+     
+       
+    
+
+
+    {
+        
+
+          "office_image": "assests/office essentials/Sticky Notes Pack.avif",
+          "name" : "STICKY-NOTES",
+          "price" : "300",
+          "description" : "Easy to stick and remove nad leaving marks & reusable for different surfaces"
+
+
+    }
+
+
+
+  
+
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "d_image" : "assests/dux.1.jpeg",
+        "name" : "dux",
+        "price"  : "250rs",
+        "description" : "DUX colours are bright, smooth, & easy to use for drawing & colouring."
+
+
+    },
+
+
+    {
+        "d_image" : "assests/dux.3.jpeg",
+        "name" : "dux",
+        "price"  : "30rs",
+         "description" : "DUX eraser is soft & smooth, making it easy to remove pencil marks from paper"
+
+
+    },
+
+
+
+
+
+    {
+        "d_image" : "assests/dux.6.jpeg",
+        "name" : "dux",
+        "price"  : "20rs",
+         "description" : "DUX pencil is strong & smooth, making writing easy  neat & clean. This is most popular in schools"
+
+
+    },
+
+
+
+
+
+    {
+        "d_image" : "assests/dux .2.jpeg",
+        "name" : "dux",
+        "price"  : "500",
+         "description" : "Gives clean & bright coverage.Makes writing look tidy & clear"
+
+
+    },
+
+
+
+
+    {
+        "d_image" : "assests/dux.4.jpeg",
+        "name" : "dux",
+        "price"  : "50rs",
+         "description" : "DUX pen writes smoothly and gives clear, neat writing & affordable prices"
+
+
+    },
+
+
+
+
+    {
+        "d_image" : "assests/dux.5.jpeg",
+        "name" : "dux",
+        "price"  : "70rs",
+        "description" : "It is comfortable to hold and makes handwriting look neat and attractive."
+         
+
+    }
+
+
+]

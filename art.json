@@ -1,0 +1,73 @@
+[
+
+     {
+          "image": "assests/pens/art-products/Acrylic Paint Set.avif",
+          "name" : "PAINT-SET",
+          "price" : "450",
+          "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+
+
+       
+    },
+{
+    
+          "image": "assests/pens/art-products/Canvas Board Pack.avif",
+          "name" : "BOARD-PACK",
+          "price" : "250",
+          "description" : "board pack strong and durable board ligth weigth and easy to carry"
+
+},
+
+     {
+        
+
+          "image": "assests/pens/art-products/Colored Pencil Set.avif",
+          "name" : "COLOERD-PENCILE",
+          "price" : "150",
+          "description" : "colored pencile is used for make the drawing more attractive and beauutifull"
+
+
+    },
+
+
+     {
+       
+
+          "image": "assests/pens/art-products/Oil Pastel Set.avif",
+          "name" : "OIL PASTEL",
+          "price" : "500",
+          "description" : "Oil pastel have brigth and rich color for paintaing and good for artist stidents"
+
+     },
+
+     {
+
+
+          "image": "assests/pens/art-products/Sketch Pad A4.avif",
+          "name" : "NOTEBOOK",
+          "price" : "500",
+          "description" : "Sketch pad is a thick & smooth paper for drawing good for srudents." 
+
+
+     },
+     
+       
+    
+
+
+    {
+        
+
+          "image": "assests/pens/art-products/Sketch Pencil Set.avif",
+          "name" : "NOTEBOOK",
+          "price" : "300",
+          "description" : "It is used to make drawing beautiful.This is preject for atrtist students"
+
+
+    }
+
+
+
+  
+
+]

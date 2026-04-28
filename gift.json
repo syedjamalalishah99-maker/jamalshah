@@ -1,0 +1,73 @@
+[
+
+     {
+          "gift_image": "assests/gift-items/Artist Gift Box.avif",
+          "name" : "PAINT-SET",
+          "price" : "450",
+          "description" : ""
+
+
+       
+    },
+{
+    
+          "gift_image": "assests/gift-items/Journal Set.avif",
+          "name" : "BOARD-PACK",
+          "price" : "250",
+          "description" : ""
+
+},
+
+     {
+        
+
+          "gift_image": "assests/gift-items/Mini Desk Kit.avif",
+          "name" : "COLOERD-PENCILE",
+          "price" : "150",
+          "description" : ""
+
+
+    },
+
+
+     {
+       
+
+          "gift_image": "assests/gift-items/Office Starter Pack.avif",
+          "name" : "OIL PASTEL",
+          "price" : "500",
+          "description" : ""
+
+     },
+
+     {
+
+
+          "gift_image": "assests/gift-items/School Set.avif",
+          "name" : "NOTEBOOK",
+          "price" : "500",
+          "description" : "" 
+
+
+     },
+     
+       
+    
+
+
+    {
+        
+
+          "gift_image": "assests/gift-items/Stationery Box.avif",
+          "name" : "NOTEBOOK",
+          "price" : "300",
+          "description" : ""
+
+
+    }
+
+
+
+  
+
+]

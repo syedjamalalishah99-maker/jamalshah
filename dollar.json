@@ -1,0 +1,61 @@
+[
+    {
+        "image" :"assests/dollar/d.png",
+        "name" : "NOTEBOOOK",
+        "price" : "200",
+        "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+         
+    },
+    
+    {
+        "image" :"assests/dollar/dollar.2.png",
+        "name" : "DOLLAR MARKERS",
+        "price" : "100",
+        "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+         
+    },
+
+
+
+
+    {
+        "image" :"assests/dollar/dollar.3.png",
+        "name" : "DOLLAR INK",
+        "price" : "70",
+        "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+         
+    },
+
+
+
+    {
+        "image" :"assests/dollar/dollar.4.png",
+        "name" : "DOLLAR  PENS",
+        "price" : "100",
+        "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+         
+    },
+
+
+
+
+    {
+        "image" :"assests/dollar/dollar.5.png",
+        "name" : "DOLLAR POINTERS",
+        "price" : "400",
+        "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+         
+    },
+
+
+
+    {
+        "image" :"assests/dollar/dollar.6.png",
+        "name" : "DOLLAR  PENS",
+        "price" : "500",
+        "description" : "paint set have brigth and smmoth colors.it is ue dthe darwing attractive"
+         
+    }
+
+
+]

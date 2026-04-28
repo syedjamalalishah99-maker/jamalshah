@@ -1,0 +1,72 @@
+[
+
+     {
+          "book_image": "assests/notebooks/book-1.avif",
+          "name" : " CLASIC  NOTEBOOK",
+          "price" : "450",
+          "description" : "200 Pages, somth writing papers perfect for office and school work"
+
+
+       
+    },
+{
+    
+          "book_image": "assests/notebooks/book-2.avif",
+          "name" : "SPIRAL NOOTEBOOK A5",
+          "price" : "250",
+          "description" : "200 Pages smooth writing papers perfect for office and school network"
+},
+
+     {
+        
+
+          "book_image": "assests/notebooks/book-3.avif",
+          "name" : " DOOTED BULLET JOUNRAL",
+          "price" : "150",
+          "description" : "200 pages smooth writing papers perfect for office and school work"
+
+
+    },
+
+
+     {
+       
+
+          "book_image": "assests/notebooks/book-4.avif",
+          "name" : "LEATHER BULLET JOUNRAL",
+          "price" : "500",
+          "description" : "200 pages smooth writing papers perfect for office and school work"
+
+     },
+
+     {
+
+
+          "book_image": "assests/notebooks/book-5.avif",
+          "name" : "MINI POCKECT NOTEBOOK",
+          "price" : "500",
+          "description" : "200 pages smooth writing papers perfect for office and school work" 
+
+
+     },
+     
+       
+    
+
+
+    {
+        
+
+          "book_image": "assests/notebooks/book-6.avif",
+          "name" : "HARD COVER NOTEBOOK ",
+          "price" : "300",
+          "description" : "200 pages smooth writing papers perfect for office and school work"
+
+
+    }
+
+
+
+  
+
+]

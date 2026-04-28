@@ -1,0 +1,184 @@
+
+<style>
+  
+  header{
+position: fixed;
+top:0;
+z-index:1000;
+background:white;
+}
+
+.contact-section{
+margin-top:100px;
+display:flex;
+justify-content:center;
+padding:40px;
+background:#f7f7f7;
+min-height:80vh;
+}
+
+.contact-box{
+background:#ced4da;
+display:flex;
+width:900px;
+border-radius:10px;
+box-shadow:0 5px 25px #000;
+padding:40px;
+gap:40px;
+}
+
+
+/* LEFT SIDE */
+
+.contact-left{
+width:40%;
+}
+
+.contact-left h2{
+margin-bottom:10px;
+}
+
+.contact-left p{
+margin-bottom:15px;
+color:#000;
+}
+
+
+/* RIGHT SIDE FORM */
+
+.contact-right{
+width:60%;
+}
+
+.contact-right form{
+display:flex;
+flex-direction:column;
+}
+
+.contact-right label{
+margin-top:10px;
+font-size:14px;
+}
+
+.contact-right input,
+.contact-right textarea{
+
+padding:10px;
+margin-top:5px;
+border:none;
+border-bottom:1px solid #ccc;
+outline:none;
+}
+
+.contact-right textarea{
+height:100px;
+resize:none;
+}
+
+.contact-right button{
+margin-top:20px;
+padding:12px;
+background:#000;
+border:none;
+color: #fff;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.contact-right button:hover{
+background:#000;
+}
+
+</style>
+
+
+<!-- navbar start  -->
+
+  <div id="navbar"></div>
+
+<!-- navbar end -->
+
+
+
+<section class="contact-section">
+
+<div class="contact-box">
+
+<div class="contact-left">
+
+<h2>Contact Us</h2>
+
+<p>
+Have questions? We'd love to hear from you.
+Fill out the form and we'll get back to you soon.
+</p>
+
+<p><strong>Email:</strong> <a href="mailto:abc@universalstationary.com " style="color: #000;">abc@universalstationary.com </a></p>
+
+<p><strong>Phone:</strong> +92 3012 552497</p>
+
+<p><strong>Address:</strong> Karachi, Pakistan</p>
+
+</div>
+
+
+<div class="contact-right">
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" pattern="[a-zA-Z\s]{3,}" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" class="form-control mt-3"
+id="email"pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z]{3,}" required>
+
+<label>Phone Number</label>
+<input type="text" placeholder="Enter phone number" class="form-control mt-3" id="number"pattern="[0-9]{3,}" required>
+
+<label>Message</label>
+<textarea placeholder="Enter your message"class="form-control mt-3" id="messege" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+
+</section>
+<h1 class="text-center mt-3">Get location</h1>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <button id="getLocationBtn" class="btn btn-warning d-block mx-auto mt-4" onclick="showLocation()">Get my Location</button>
+
+                <div class="map-container mt-4" id="map" style="width: 100%; height: 500px; margin: auto 20px;">
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+ 
+
+    <div id="footer"></div>
+
+     <script src="./new.js"></script>
+
+
+<script src="./app.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>
+
+<a href="mailto:abc@gmail.com" ></a>

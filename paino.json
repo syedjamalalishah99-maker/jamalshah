@@ -1,0 +1,55 @@
+[
+    {
+        "p_image":"assests/brands pen/p barnd .1.jpeg",
+        "name" : "PENCILE",
+        "price" : "30",
+        "description" : "Paino pencile easily blendable & have Durable wood casing"
+    },
+
+
+     {
+        "p_image": "assests/brands pen/p barnd .2.jpeg",
+        "name" : "HIGHLIGHTER",
+        "price" : "50",
+        "description" : "Paino highlighter have dark ink flow & have smooth writing"
+    },
+
+
+
+
+     {
+        "p_image": "assests/brands pen/p barnd .3.jpeg",
+        "name" : "GEL-PEN",
+        "price" : "60",
+        "description" : "Piano gelpen ahve smooth writing and have rech ink flow"
+    },
+
+
+
+
+     {
+        "p_image": "assests/brands pen/p barnd .4.jpeg",
+        "name" : "",
+        "price" : "50",
+        "description" : "Piano makers have bright and blod color and quuick dry ink"
+    },
+
+
+
+
+     {
+        "p_image": "assests/brands pen/p barnd .5.jpeg",
+        "name" : "",
+        "price" : "60",
+        "description" : "Piano ink pen have dark ink flow and ligth weigth design"
+    },
+
+
+
+     {
+        "p_image": "assests/brands pen/p barnd .6.jpeg",
+        "name" : "",
+        "price" : "",
+        "description" : "piano ballpen have consistent ink flow and fine ball tip"
+    }
+]

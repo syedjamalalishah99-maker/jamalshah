@@ -1,0 +1,63 @@
+[
+   { "Dom_image" : "assests/dom/dom.1.jpeg",
+    "title" : "POINTER",
+    "price" : "",
+    "discription" : "Dom pointer have high-quality and strong lead and have ligth weigth"
+
+
+},
+
+
+
+ { "Dom_image" : "assests/dom/dom.2.jpeg",
+    "title" : "COLOR-PENCILE",
+    "price" : "",
+     "discription" : "Dom colors hsve brigth and somooth color good for arts work"
+
+
+},
+
+
+
+
+ { "Dom_image" : "assests/dom/dom.3.jpeg",
+    "title" : "ERASNER",
+    "price" : "",
+     "discription" : "Dom erasner work smoothly and have non-toxic and long lasting"
+
+
+},
+
+
+
+
+ { "Dom_image" : "assests/dom/dom4.jpeg",
+    "title" : "GEL-PEN",
+    "price" : "",
+     "discription" : "DOMS Gel Pen gives smooth and clear writing. Perfect for work"
+
+
+},
+
+
+
+
+ { "Dom_image" : "assests/dom/dom.5.jpeg",
+    "title" : "NOTEBOOK",
+    "price" : "",
+     "discription" : "DOMS Notebook is perfect for neat and clear writing."
+
+
+},
+
+
+
+
+ { "Dom_image" : "assests/dom/dom.6.jpeg",
+    "title" : "",
+    "price" : "",
+    "discription" : "DOMS Markers give bright and bold writing.Perfect for drawing."
+
+}
+
+]

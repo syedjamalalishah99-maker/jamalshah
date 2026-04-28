@@ -1,0 +1,77 @@
+[
+
+     {
+          "image": "assests/pens/pen-2.avif",
+          "name" : "DOLLAR PEN",
+          "price" : "450",
+          "description" : "Dollar stationary pens - affordable, reliable, and smooth writing!"
+    },
+{
+    
+          "image": "assests/data.1.jpeg",
+          "name" : "DOM PAINTING",
+          "price" : "250",
+          "description" : "Dom stationary brand painting-",
+          "pdf_link": "sample.pdf"
+},
+
+     {
+        
+
+          "image": "assests/data.2.jpeg",
+          "name" : "DUX ERASER",
+          "price" : "150",
+          "description" : "Dux eraser - soft, gentle, and effective 👍"
+
+
+    },
+
+
+     {
+       
+
+          "image": "assests/data.5.jpeg",
+          "name" : " DUX FOUNTAIN PEN ",
+          "price" : "500",
+          "description" : "Dux fountain pen writes smoothly alway",
+          "pdf_link": "sample.pdf"
+     },
+
+     {
+
+
+          "image": "assests/data.3.jpeg",
+          "name" : "PIANO BROWN PENCILE",
+          "price" : "500",
+          "description" : "Piano pencile have smooth writhing and ",
+          "pdf_link": "sample.pdf"
+
+     },
+     
+       
+    
+
+
+    {
+        
+
+          "image": "assests/notebooks/book-8.avif",
+          "name" : "DEEP PALNER JOURNAL",
+          "price" : "300",
+          "description" : "200 pages, smooth writing paper.",
+          "pdf_link": "sample.pdf"
+
+    }
+
+
+
+  
+
+]
+
+
+
+
+
+
+

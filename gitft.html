@@ -1,0 +1,75 @@
+<style>
+
+
+  header{
+position: fixed;
+top:0;
+z-index:1000;
+background:white;
+}
+
+</style>
+
+
+     <!-- navbar -->
+
+<div id="navbar">
+
+</div>
+<!-- navbar end -->
+ 
+
+  <!-- Product List -->
+  <div class="container mt-5 mb-5" style="margin-top: 100px !important;">
+    <h1 class="text-center mt-5 mb-5">Gift Items</h1>
+    <div class="row" id="myrow"></div>
+  
+  </div>
+
+
+
+<script>
+  // data fetching 
+let html = "";
+fetch('./gift.json')
+  .then(response => response.json())
+  .then(json => {
+    for (let data of json) {
+      html += `
+        <div class="col-sm-12 col-md-6 col-lg-4 mb-5 d-flex justify-content-center">
+          <div class="card" style="width: 18rem;">
+            <img src="${data.gift_image}" class="card-img-top" alt="..." height="300">
+            <div class="card-body">
+              <h5 class="card-title">${data.name}</h5>
+              <h5 class="card-title">Rs ${data.price}</h5>
+             
+              <a href="#" class="btn btn-info view" data-id="${data.id}" style='background-color: #031331;color:white;' onclick='mydata()'>Add to Cart</a>
+           <a href='sample.pdf' download='' style='color:#031331;'><i class="fa-solid fa-circle-arrow-down" style='cursor:pointer;'></i></a>
+            </div>
+          </div>
+        </div>`
+    }
+    document.getElementById("myrow").innerHTML = html;
+ 
+    
+  });
+
+
+  
+   function mydata(){
+    alert('your data added in your cart')
+  }
+</script>
+
+<div id="footer">
+  
+</div>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+
+
+</body>
+</html>
+    
